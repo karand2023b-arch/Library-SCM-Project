@@ -12,6 +12,10 @@ def add_book(book):
     print(book,"added successfully")
 
 add_book("Computer Networks")
+def issue_book(book):
+    print(book,"issued successfully")
+
+issue_book("Python Programming")
 
 show_version()
 show_books()
