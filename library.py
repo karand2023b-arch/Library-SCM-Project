@@ -6,6 +6,12 @@ def show_books():
     with open("books.txt","r") as f:
         print("\nAvailable Books:")
         print(f.read())
+def add_book(book):
+    with open("books.txt","a") as f:
+        f.write(book + "\n")
+    print(book,"added successfully")
+
+add_book("Computer Networks")
 
 show_version()
 show_books()
